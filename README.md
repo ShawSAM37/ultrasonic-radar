@@ -46,3 +46,7 @@ consumes.
 | SG90 servo | 180° sweep, 3D-printed sensor mount |
 | RGB LED | distance-zone indicator |
 | Piezo buzzer | proximity tone (1000–250 Hz) |
+
+## License
+
+Released under the [MIT License](LICENSE).
